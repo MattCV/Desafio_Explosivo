@@ -19,5 +19,5 @@ El objetivo principal de este desarrollo fue construir desde cero la lógica com
 ## Configuración de la base de datos
 
 1. Ejecute el script `database/Desafio_ExplosivoDB.sql` en SQL Server para crear la base de datos `Desafio_ExplosivoDB` y sus tablas.
-2. La conexión está configurada en `Desafío_Explosivo/App.config` con la instancia local `.`\`SQLEXPRESS`.
+2. La conexión está configurada en `Desafío_Explosivo/App.config` usando la instancia `.\SQLEXPRESS`.
 3. Si utiliza otra instancia de SQL Server, actualice el valor `Data Source` de la cadena `DesafioExplosivoCon` en `App.config`.
