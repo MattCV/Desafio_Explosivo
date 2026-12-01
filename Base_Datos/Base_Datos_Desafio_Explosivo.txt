@@ -1,0 +1,18 @@
+Create Database Desafio_ExplosivoDB
+USE Desafio_ExplosivoDB
+
+CREATE TABLE Usuarios ( 
+    NombreUsuario VARCHAR(50) PRIMARY KEY NOT NULL,
+    Contraseña VARCHAR(100) NOT NULL,   
+)
+
+Create table Estadisticas(
+NombreUsuario varchar(50) PRIMARY KEY,
+Victorias INT DEFAULT 0,
+Derrotas INT DEFAULT 0,
+MejorTiempoFacil INT DEFAULT NULL,
+MejorTiempoMedio INT DEFAULT NULL,
+MejorTiempoDificil INT DEFAULT NULL
+
+Foreign key (NombreUsuario) REFERENCES Usuarios(NombreUsuario)
+)

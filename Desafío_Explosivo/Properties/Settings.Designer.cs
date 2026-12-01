@@ -26,8 +26,7 @@ namespace Desafío_Explosivo.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=Mateo\\SQLEXPRESS01;Initial Catalog=DB_Desafio_Explosivo;Integrated Se" +
-            "curity=True;Encrypt=False")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=.\\SQLEXPRESS;Initial Catalog=Desafio_ExplosivoDB;Integrated Security=True;TrustServerCertificate=True")]
         public string Valor {
             get {
                 return ((string)(this["Valor"]));

@@ -1,6 +1,7 @@
 ﻿using System;
 using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data.SqlClient; // Inicializa el paquete NuGet para la conexión a SQL Server
 using System.Drawing;
 using System.Linq;
@@ -27,7 +28,7 @@ namespace Desafío_Explosivo
         {
             try
             {
-                string strCon = "Data Source=DESKTOP-3ING46S\\SQLEXPRESS;Initial Catalog=Desafio_ExplosivoDB;Integrated Security=True;TrustServerCertificate=True";
+                string strCon = ConfigurationManager.ConnectionStrings["DesafioExplosivoCon"].ConnectionString;
 
                 conn = new SqlConnection(strCon);
                 conn.Open();
